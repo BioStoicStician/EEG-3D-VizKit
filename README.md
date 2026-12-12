@@ -41,6 +41,12 @@ eeg3dvizkit audit -i /path/to/SEED_Dataset -o /path/to/EEG_Audit --threshold 150
 eeg3dvizkit all -i /path/to/SEED_Dataset -o /path/to/EEG_Output --mat-key ch --cmap cividis
 ```
 
+## Associated Publication
+
+This visualization and overshoot-auditing toolkit was used in the following peer-reviewed study:
+
+- **Emotional State Classification from MUSIC-Based Features of Multichannel EEG Signals**, *Bioengineering* 10(1), 99 (2023) — [MDPI Article](https://www.mdpi.com/2306-5354/10/1/99)
+
 ## License
 
 MIT License — free to use, modify, and redistribute. See [LICENSE](LICENSE).
